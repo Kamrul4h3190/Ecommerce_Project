@@ -35,5 +35,4 @@ build/
 *.txt
 
 ###Docker###
-.env
 .env.docker
